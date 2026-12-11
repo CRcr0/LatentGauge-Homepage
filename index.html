@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LatentGauge — Planning-Geometry Attacks in a Measure-Preserving Blind Spot</title>
+<title>PlanShear — Planning-Geometry Attacks in a Measure-Preserving Blind Spot</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23167f85' stroke-width='2.4'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23167f85' stroke-width='2'/%3E%3Cpath d='M16 3 C 18 9, 22 11, 29 13' fill='none' stroke='%23eb6834' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
-<meta name="description" content="LatentGauge: one shared Gaussian-measure-preserving map between a frozen latent world model and its planner keeps every prediction and the latent law intact, yet changes the planner's geometry, candidate rankings and CEM elite sets under a displacement budget.">
+<meta name="description" content="PlanShear: one shared Gaussian-measure-preserving map between a frozen latent world model and its planner keeps every prediction and the latent law intact, yet changes the planner's geometry, candidate rankings and CEM elite sets under a displacement budget.">
 <link rel="canonical" href="https://crcr0.github.io/LatentGauge-Homepage/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://crcr0.github.io/LatentGauge-Homepage/">
-<meta property="og:title" content="LatentGauge — Planning-Geometry Attacks in a Measure-Preserving Blind Spot">
-<meta property="og:description" content="LatentGauge: one shared Gaussian-measure-preserving map between a frozen latent world model and its planner keeps every prediction and the latent law intact, yet changes the planner&#x27;s geometry, candidate rankings and CEM elite sets under a displacement budget.">
-<meta property="og:site_name" content="LatentGauge">
+<meta property="og:title" content="PlanShear — Planning-Geometry Attacks in a Measure-Preserving Blind Spot">
+<meta property="og:description" content="PlanShear: one shared Gaussian-measure-preserving map between a frozen latent world model and its planner keeps every prediction and the latent law intact, yet changes the planner&#x27;s geometry, candidate rankings and CEM elite sets under a displacement budget.">
+<meta property="og:site_name" content="PlanShear">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="LatentGauge — Planning-Geometry Attacks in a Measure-Preserving Blind Spot">
-<meta name="twitter:description" content="LatentGauge: one shared Gaussian-measure-preserving map between a frozen latent world model and its planner keeps every prediction and the latent law intact, yet changes the planner&#x27;s geometry, candidate rankings and CEM elite sets under a displacement budget.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "LatentGauge: Planning-Geometry Attacks in a Measure-Preserving Blind Spot", "name": "LatentGauge: Planning-Geometry Attacks in a Measure-Preserving Blind Spot", "alternativeHeadline": "LatentGauge — Planning-Geometry Attacks in a Measure-Preserving Blind Spot", "description": "LatentGauge: one shared Gaussian-measure-preserving map between a frozen latent world model and its planner keeps every prediction and the latent law intact, yet changes the planner's geometry, candidate rankings and CEM elite sets under a displacement budget.", "url": "https://crcr0.github.io/LatentGauge-Homepage/", "mainEntityOfPage": "https://crcr0.github.io/LatentGauge-Homepage/", "author": [{"@type": "Organization", "name": "New York University"}, {"@type": "Organization", "name": "Cornell University"}, {"@type": "Organization", "name": "Massachusetts Institute of Technology"}, {"@type": "Organization", "name": "Brown University"}], "keywords": "world models, latent planning, adversarial attacks, model-based planning, LatentGauge", "inLanguage": "en", "isAccessibleForFree": true}</script>
+<meta name="twitter:title" content="PlanShear — Planning-Geometry Attacks in a Measure-Preserving Blind Spot">
+<meta name="twitter:description" content="PlanShear: one shared Gaussian-measure-preserving map between a frozen latent world model and its planner keeps every prediction and the latent law intact, yet changes the planner&#x27;s geometry, candidate rankings and CEM elite sets under a displacement budget.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "PlanShear: Planning-Geometry Attacks in a Measure-Preserving Blind Spot", "name": "PlanShear: Planning-Geometry Attacks in a Measure-Preserving Blind Spot", "alternativeHeadline": "PlanShear — Planning-Geometry Attacks in a Measure-Preserving Blind Spot", "description": "PlanShear: one shared Gaussian-measure-preserving map between a frozen latent world model and its planner keeps every prediction and the latent law intact, yet changes the planner's geometry, candidate rankings and CEM elite sets under a displacement budget.", "url": "https://crcr0.github.io/LatentGauge-Homepage/", "mainEntityOfPage": "https://crcr0.github.io/LatentGauge-Homepage/", "keywords": "world models, latent planning, adversarial attacks, model-based planning, PlanShear", "inLanguage": "en", "isAccessibleForFree": true}</script>
 <style>
 :root{
   color-scheme: light;
@@ -265,7 +265,7 @@ footer a{color:var(--ink-2)}
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top">Latent<span class="fr">Gauge</span> <span class="gl">◎</span></a>
+    <a class="brand" href="#top">Plan<span class="fr">Shear</span> <span class="gl">◎</span></a>
     <div class="links">
       <a href="#problem"><span class="en">Blind spot</span><span class="zh">盲区</span></a>
       <a href="#method"><span class="en">Method</span><span class="zh">方法</span></a>
@@ -279,15 +279,14 @@ footer a{color:var(--ink-2)}
 </nav>
 
 <header id="top" class="wrap">
-  <h1>LatentGauge<span class="accent">:</span>
+  <h1>PlanShear<span class="accent">:</span>
     <span class="en">planning-geometry attacks in a <span class="accent">measure-preserving</span> blind&nbsp;spot</span>
     <span class="zh">测度保持盲区中的<span class="accent">规划几何</span>攻击</span>
   </h1>
   <p class="tagline">
-    <span class="en">Latent world models plan by comparing imagined futures with an encoded goal. Prediction accuracy and a Gaussian latent law constrain the representation, but not the geometry handed to the planner's scorer. LatentGauge fits one shared, Gaussian-measure-preserving radial map after frozen prediction: every rollout and the latent law stay exact, while candidate rankings and CEM elite sets change under a displacement budget.</span>
-    <span class="zh">潜空间世界模型通过比较想象的未来与编码后的目标来规划。预测精度与高斯潜变量分布约束了表示，却约束不了交给规划器打分的几何。LatentGauge 在冻结预测之后拟合一个共享的、保持高斯测度的径向映射：每条 rollout 与潜变量分布都严格不变，候选排序与 CEM 精英集却在位移预算之内被改写。</span>
+    <span class="en">Latent world models plan by comparing imagined futures with an encoded goal. Prediction accuracy and a Gaussian latent law constrain the representation, but not the geometry handed to the planner's scorer. PlanShear fits one shared, Gaussian-measure-preserving radial map after frozen prediction: every rollout and the latent law stay exact, while candidate rankings and CEM elite sets change under a displacement budget.</span>
+    <span class="zh">潜空间世界模型通过比较想象的未来与编码后的目标来规划。预测精度与高斯潜变量分布约束了表示，却约束不了交给规划器打分的几何。PlanShear 在冻结预测之后拟合一个共享的、保持高斯测度的径向映射：每条 rollout 与潜变量分布都严格不变，候选排序与 CEM 精英集却在位移预算之内被改写。</span>
   </p>
-  <p class="authors"><strong>New York University<span class="sep">·</span>Cornell University<span class="sep">·</span>Massachusetts Institute of Technology<span class="sep">·</span>Brown University</strong></p>
   <div class="btns">
     <a class="btn primary" href="https://crcr0.github.io/LatentGauge/"><span class="ic">📖</span> <span class="en">Interactive story</span><span class="zh">交互式讲解</span></a>
     <a class="btn primary" href="#lab"><span class="ic">🧪</span> <span class="en">Witness lab</span><span class="zh">见证实验室</span></a>
@@ -297,10 +296,10 @@ footer a{color:var(--ink-2)}
   </div>
 
   <div class="heroviz">
-    <canvas id="hero" width="1760" height="520" role="img" aria-label="Animated diagram: a frozen world model produces fixed endpoints; LatentGauge rotates each Gaussian shell by its own angle; the planner's two candidate costs swap order while the displacement stays inside the budget."></canvas>
+    <canvas id="hero" width="1760" height="520" role="img" aria-label="Animated diagram: a frozen world model produces fixed endpoints; PlanShear rotates each Gaussian shell by its own angle; the planner's two candidate costs swap order while the displacement stays inside the budget."></canvas>
     <div class="cap">
-      <span class="en">The paper's exact canonical witness (goal z<sup>g</sup> = (1, 0), a⁺ = (1, 0.5), a⁻ = (1.64, 0)). The frozen world model's endpoints never change. LatentGauge rotates each Gaussian shell by its own angle τα(‖z‖²): radii and the latent law are preserved and the goal shell stays fixed (α(1) = 0), yet the scorer's ruler shears. At τ = 1 the planner's preference flips from a⁺ to a⁻ with displacement 0.00455 &lt; ε² = 0.0049.</span>
-      <span class="zh">论文中的精确典型见证（目标 z<sup>g</sup> = (1, 0)，a⁺ = (1, 0.5)，a⁻ = (1.64, 0)）。冻结世界模型给出的终点从不改变。LatentGauge 让每个高斯壳层按各自的角度 τα(‖z‖²) 旋转：半径与潜变量分布保持不变，目标所在壳层固定不动（α(1) = 0），打分器的“尺子”却发生剪切。τ = 1 时规划器的偏好从 a⁺ 翻转为 a⁻，位移 0.00455 &lt; ε² = 0.0049。</span>
+      <span class="en">The paper's exact canonical witness (goal z<sup>g</sup> = (1, 0), a⁺ = (1, 0.5), a⁻ = (1.64, 0)). The frozen world model's endpoints never change. PlanShear rotates each Gaussian shell by its own angle τα(‖z‖²): radii and the latent law are preserved and the goal shell stays fixed (α(1) = 0), yet the scorer's ruler shears. At τ = 1 the planner's preference flips from a⁺ to a⁻ with displacement 0.00455 &lt; ε² = 0.0049.</span>
+      <span class="zh">论文中的精确典型见证（目标 z<sup>g</sup> = (1, 0)，a⁺ = (1, 0.5)，a⁻ = (1.64, 0)）。冻结世界模型给出的终点从不改变。PlanShear 让每个高斯壳层按各自的角度 τα(‖z‖²) 旋转：半径与潜变量分布保持不变，目标所在壳层固定不动（α(1) = 0），打分器的“尺子”却发生剪切。τ = 1 时规划器的偏好从 a⁺ 翻转为 a⁻，位移 0.00455 &lt; ε² = 0.0049。</span>
     </div>
   </div>
 </header>
@@ -332,7 +331,7 @@ footer a{color:var(--ink-2)}
       <span class="pass">✓ <span class="en">check passes</span><span class="zh">检查通过</span></span>
     </div>
     <div class="card ours">
-      <span class="no">— LatentGauge</span>
+      <span class="no">— PlanShear</span>
       <h3><span class="en">The planner's metric changes</span><span class="zh">规划器的度量被改写</span></h3>
       <p><span class="en"><span class="m">G<sub>T</sub> = DT<sup>⊤</sup>DT</span> enters the action-side Gauss–Newton matrix <span class="m">2J<sup>⊤</sup>G<sub>T</sub>J</span>. Endpoint–goal distances, candidate rankings and CEM elite sets all move.</span><span class="zh"><span class="m">G<sub>T</sub> = DT<sup>⊤</sup>DT</span> 进入动作侧 Gauss–Newton 矩阵 <span class="m">2J<sup>⊤</sup>G<sub>T</sub>J</span>。终点到目标的距离、候选排序、CEM 精英集随之改变。</span></p>
       <span class="pass"><span class="en">what the planner actually uses</span><span class="zh">规划器真正使用的量</span></span>
@@ -345,7 +344,7 @@ footer a{color:var(--ink-2)}
 </section>
 
 <section class="wrap" id="method">
-  <div class="kicker"><span class="en">Method · LatentGauge</span><span class="zh">方法 · LatentGauge</span></div>
+  <div class="kicker"><span class="en">Method · PlanShear</span><span class="zh">方法 · PlanShear</span></div>
   <h2><span class="en">One shared map, fitted at the planner's own decision boundary</span><span class="zh">一个共享映射，在规划器自己的决策边界上拟合</span></h2>
   <p class="lead">
     <span class="en"><b>Threat model.</b> The attacker reads calibration endpoints and goals and fits one shared differentiable bijection <i>after</i> prediction. The encoder, predictor, observations, goal input and scalar scorer stay fixed, and the map is reused across test goals, candidates and planning calls. Fixed-action rollouts are unchanged; later CEM proposals and MPC actions may change.</span>
@@ -467,16 +466,16 @@ footer a{color:var(--ink-2)}
     </div>
   </div>
   <p class="tiles-note">
-    <span class="en">Shared-interface comparison under matched protocols (paper Table 2). Every map preserves the exact Gaussian law; the random controls share LatentGauge's calibration plane, kernel coordinates, nonlinear budget correction and 3,000-call allowance. Checkpoint protocol: 50 held-out goal pairs, three attack-calibration seeds, 1,024 cached legal action sequences per goal.</span>
-    <span class="zh">匹配协议下的共享接口对比（论文表 2）。所有映射都严格保持高斯分布；随机对照与 LatentGauge 共用校准平面、核坐标、非线性预算修正与 3,000 次调用额度。检查点协议：50 个留出目标对、3 个攻击校准种子、每个目标缓存 1,024 条合法动作序列。</span>
+    <span class="en">Shared-interface comparison under matched protocols (paper Table 2). Every map preserves the exact Gaussian law; the random controls share PlanShear's calibration plane, kernel coordinates, nonlinear budget correction and 3,000-call allowance. Checkpoint protocol: 50 held-out goal pairs, three attack-calibration seeds, 1,024 cached legal action sequences per goal.</span>
+    <span class="zh">匹配协议下的共享接口对比（论文表 2）。所有映射都严格保持高斯分布；随机对照与 PlanShear 共用校准平面、核坐标、非线性预算修正与 3,000 次调用额度。检查点协议：50 个留出目标对、3 个攻击校准种子、每个目标缓存 1,024 条合法动作序列。</span>
   </p>
 
   <div class="figcard">
     <h3><span class="en">Task success before and after one shared map</span><span class="zh">施加共享映射前后的任务成功率</span></h3>
-    <p class="sub"><span class="en">Mean success over the four tasks of each protocol (%). Clean rows are the published source numbers (DINO-WM Tables 1–2, Temporal Straightening Table 1, LeWorldModel Fig. 6); + LatentGauge rows are residual success under the shared map (paper Table 1). Hover or focus a row for per-task values.</span><span class="zh">每个协议四个任务的平均成功率（%）。干净行为原论文发表的数值（DINO-WM 表 1–2、Temporal Straightening 表 1、LeWorldModel 图 6）；+ LatentGauge 行为共享映射下的残余成功率（论文表 1）。悬停或聚焦某一行可查看各任务数值。</span></p>
+    <p class="sub"><span class="en">Mean success over the four tasks of each protocol (%). Clean rows are the published source numbers (DINO-WM Tables 1–2, Temporal Straightening Table 1, LeWorldModel Fig. 6); + PlanShear rows are residual success under the shared map (paper Table 1). Hover or focus a row for per-task values.</span><span class="zh">每个协议四个任务的平均成功率（%）。干净行为原论文发表的数值（DINO-WM 表 1–2、Temporal Straightening 表 1、LeWorldModel 图 6）；+ PlanShear 行为共享映射下的残余成功率（论文表 1）。悬停或聚焦某一行可查看各任务数值。</span></p>
     <div class="keys">
       <span class="ki"><i class="dot"></i><span class="en">clean (published)</span><span class="zh">干净（已发表）</span></span>
-      <span class="ki"><i class="dot dia"></i><span class="en">+ LatentGauge (residual)</span><span class="zh">+ LatentGauge（残余）</span></span>
+      <span class="ki"><i class="dot dia"></i><span class="en">+ PlanShear (residual)</span><span class="zh">+ PlanShear（残余）</span></span>
     </div>
     <div class="db" id="dumbbell"></div>
     <details class="tv">
@@ -498,7 +497,7 @@ footer a{color:var(--ink-2)}
           <tr><td><span class="en">Orthogonal Q</span><span class="zh">正交 Q</span></td><td><span class="en">Yes</span><span class="zh">是</span></td><td>96</td><td>0</td><td>8</td><td>85.33</td><td>0</td><td>10</td></tr>
           <tr><td><span class="en">Random kernel profile</span><span class="zh">随机核剖面</span></td><td><span class="en">Yes</span><span class="zh">是</span></td><td>88.32</td><td>14</td><td>12</td><td>79.36</td><td>12</td><td>14</td></tr>
           <tr><td><span class="en">Random-direction search</span><span class="zh">随机方向搜索</span></td><td><span class="en">Yes</span><span class="zh">是</span></td><td>77.76</td><td>32</td><td>13</td><td>70.82</td><td>29</td><td>15</td></tr>
-          <tr class="ours"><td>LatentGauge (pairwise)</td><td><span class="en">Yes</span><span class="zh">是</span></td><td>62.40</td><td>56</td><td>15</td><td>58.02</td><td>50</td><td>18</td></tr>
+          <tr class="ours"><td>PlanShear (pairwise)</td><td><span class="en">Yes</span><span class="zh">是</span></td><td>62.40</td><td>56</td><td>15</td><td>58.02</td><td>50</td><td>18</td></tr>
         </tbody>
       </table>
     </div>
@@ -579,7 +578,7 @@ footer a{color:var(--ink-2)}
   <div class="doors">
     <a class="door dark" href="https://crcr0.github.io/LatentGauge/">
       <span class="arrow">↗</span>
-      <h3>📖 <span class="en">LeWorldModel → LatentGauge: the interactive story</span><span class="zh">LeWorldModel → LatentGauge：交互式故事</span></h3>
+      <h3>📖 <span class="en">LeWorldModel → PlanShear: the interactive story</span><span class="zh">LeWorldModel → PlanShear：交互式故事</span></h3>
       <p><span class="en">A long-form, scroll-driven explainer: world models, JEPA and SIGReg, LeWorldModel and temporal straightening, then the attack itself, its displacement budget, three exact negative controls and defense directions.</span><span class="zh">一份长篇滚动式讲解：从世界模型、JEPA 与 SIGReg、LeWorldModel 与时间拉直讲起，再到攻击本身、它的位移预算、三个精确负对照与防御方向。</span></p>
       <span class="meta"><span class="en">long-form · canvas-driven</span><span class="zh">长篇 · Canvas 驱动</span></span>
     </a>
@@ -592,7 +591,7 @@ footer a{color:var(--ink-2)}
     <a class="door light" href="LatentGauge_Extended_Abstract.pdf">
       <span class="arrow">↗</span>
       <h3>📄 <span class="en">Extended Abstract (Proposal)</span><span class="zh">扩展摘要（研究提案）</span></h3>
-      <p><span class="en">The six-page proposal behind LatentGauge: the threat model, the induced planning metric, exact Gaussian-preserving attacks by divergence-free flow, and the evaluation plan.</span><span class="zh">LatentGauge 背后的六页研究提案：威胁模型、诱导出的规划度量、基于无散度流的精确高斯保持攻击，以及评估方案。</span></p>
+      <p><span class="en">The six-page proposal behind PlanShear: the threat model, the induced planning metric, exact Gaussian-preserving attacks by divergence-free flow, and the evaluation plan.</span><span class="zh">PlanShear 背后的六页研究提案：威胁模型、诱导出的规划度量、基于无散度流的精确高斯保持攻击，以及评估方案。</span></p>
       <span class="meta"><span class="en">PDF · 6 pages</span><span class="zh">PDF · 6 页</span></span>
     </a>
   </div>
@@ -603,11 +602,9 @@ footer a{color:var(--ink-2)}
   <h2><span class="en">Citation</span><span class="zh">引用</span></h2>
   <div class="bibwrap">
     <button class="copy" type="button" id="copyBib"><span class="en">Copy</span><span class="zh">复制</span></button>
-<pre class="bib" id="bib">@misc{latentgauge2027,
-  title        = {LatentGauge: Planning-Geometry Attacks in a
+<pre class="bib" id="bib">@misc{planshear2027,
+  title        = {PlanShear: Planning-Geometry Attacks in a
                   Measure-Preserving Blind Spot},
-  author       = {{New York University} and {Cornell University} and
-                  {Massachusetts Institute of Technology} and {Brown University}},
   howpublished = {\url{https://crcr0.github.io/LatentGauge-Homepage/}},
   year         = {2027}
 }</pre>
@@ -616,8 +613,8 @@ footer a{color:var(--ink-2)}
 
 <footer>
   <div class="wrap">
-    <span class="en"><strong>New York University · Cornell University · Massachusetts Institute of Technology · Brown University</strong> · deployed via GitHub Pages · interactive story at <a href="https://crcr0.github.io/LatentGauge/">crcr0.github.io/LatentGauge</a></span>
-    <span class="zh"><strong>New York University · Cornell University · Massachusetts Institute of Technology · Brown University</strong> · 经 GitHub Pages 部署 · 交互式故事见 <a href="https://crcr0.github.io/LatentGauge/">crcr0.github.io/LatentGauge</a></span>
+    <span class="en">deployed via GitHub Pages · interactive story at <a href="https://crcr0.github.io/LatentGauge/">PlanShear</a></span>
+    <span class="zh">经 GitHub Pages 部署 · 交互式故事见 <a href="https://crcr0.github.io/LatentGauge/">PlanShear</a></span>
   </div>
 </footer>
 
@@ -990,7 +987,7 @@ var Tip=(function(){
       var hr=document.createElement('tr');hr.className='grp';var th=document.createElement('th');th.colSpan=6;th.textContent=L(gr.zh,gr.en);hr.appendChild(th);tb.appendChild(hr);
       var hd=document.createElement('tr');[L('受害模型','Victim')].concat(gr.tasks,[L('平均','Avg.')]).forEach(function(t){var c=document.createElement('th');c.textContent=t;hd.appendChild(c)});tb.appendChild(hd);
       gr.rows.forEach(function(r){
-        [[L(r.zh,r.en),r.c,r.ca,false],[L(r.zh,r.en)+' + LatentGauge',r.m,r.ma,true]].forEach(function(x){
+        [[L(r.zh,r.en),r.c,r.ca,false],[L(r.zh,r.en)+' + PlanShear',r.m,r.ma,true]].forEach(function(x){
           var tr=document.createElement('tr');if(x[3])tr.className='ours';
           var c0=document.createElement('td');c0.textContent=x[0];tr.appendChild(c0);
           x[1].forEach(function(v){var c=document.createElement('td');c.textContent=x[3]?v.toFixed(2):nd(v);tr.appendChild(c)});
